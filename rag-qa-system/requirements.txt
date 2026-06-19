@@ -1,0 +1,27 @@
+# Core RAG
+langchain==0.2.16
+langchain-openai==0.1.23
+langchain-community==0.2.16
+chromadb==0.5.3
+openai==1.40.0
+
+# API
+fastapi==0.112.0
+uvicorn[standard]==0.30.6
+pydantic==2.8.2
+python-multipart==0.0.9
+
+# Document loading
+pypdf==4.3.1
+beautifulsoup4==4.12.3
+requests==2.32.3
+
+# Evaluation
+ragas==0.1.14
+datasets==2.20.0
+pandas==2.2.2
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.5
+loguru==0.7.2

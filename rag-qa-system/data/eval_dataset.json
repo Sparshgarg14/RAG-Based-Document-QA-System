@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is Retrieval Augmented Generation?",
+    "ground_truth": "Retrieval Augmented Generation (RAG) is a technique that combines information retrieval with language model generation. It retrieves relevant documents from a knowledge base and uses them as context to generate accurate, grounded answers."
+  },
+  {
+    "question": "What are the main components of a RAG pipeline?",
+    "ground_truth": "A RAG pipeline consists of: a document loader for ingesting data, a text splitter for chunking documents, an embedding model for creating vector representations, a vector store for similarity search, and a language model for generating answers."
+  },
+  {
+    "question": "What metrics does RAGAS use to evaluate RAG systems?",
+    "ground_truth": "RAGAS uses four main metrics: faithfulness (is the answer grounded in context), answer relevancy (does the answer address the question), context precision (are retrieved chunks relevant), and context recall (did retrieval find all needed information)."
+  }
+]
